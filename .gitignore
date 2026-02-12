@@ -1,0 +1,9 @@
+# Ignore OS files
+.DS_Store
+
+# Ignore environment files
+.env
+
+# Ignore credential files
+*.pem
+*.key
